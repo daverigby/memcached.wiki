@@ -4,4 +4,4 @@ This started as Couchbase's fork of the upstream `memcached` project. It has sub
 
 # Architecture
 
-* [KV-Engine Bible]
+* [[KV-Engine Architecture]]
